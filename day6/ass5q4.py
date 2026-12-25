@@ -16,7 +16,7 @@ def fun1():
         print(f"students who attended only Monday: {monday_students.difference(tuesday_students)}")
     else:
         print("no student attended only Monday")
-
+ 
     if tuesday_students.difference(monday_students):
         print(f"students who attended only tuesday: {tuesday_students.difference(monday_students)}")
     else:
